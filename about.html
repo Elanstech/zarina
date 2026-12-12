@@ -548,6 +548,15 @@
             line-height: 1.6;
             flex-grow: 1;
         }
+
+        /* A team card with no photo yet: its text sits in the middle of the card, not at the top with a gap under it */
+        .team-member > .team-info:only-child {
+            justify-content: center;
+        }
+
+        .team-member > .team-info:only-child .team-bio {
+            flex-grow: 0;
+        }
         
         .team-group-photo {
             margin-top: 50px;
@@ -1198,9 +1207,6 @@
                 
                 <!-- Sharona Baturov -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="100">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Sharona Baturov">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Sharona Baturov</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1210,9 +1216,6 @@
                 
                 <!-- Iosef Talapin -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="200">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Iosef Talapin">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Iosef Talapin</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1222,9 +1225,6 @@
                 
                 <!-- Mikhail Malakov -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="100">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Mikhail Malakov">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Mikhail Malakov</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1234,9 +1234,6 @@
                 
                 <!-- Alla Rubin -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="200">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Alla Rubin">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Alla Rubin</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1246,9 +1243,6 @@
                 
                 <!-- Dilafruzkohn Mahmetova -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="300">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Dilafruzkohn Mahmetova">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Dilafruzkohn Mahmetova</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1258,9 +1252,6 @@
                 
                 <!-- Andrea M. LoBiondo -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="100">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Andrea M. LoBiondo">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Andrea M. LoBiondo</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1270,9 +1261,6 @@
                 
                 <!-- Eli Shalamov -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="200">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Eli Shalamov">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Eli Shalamov</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1330,9 +1318,6 @@
                 
                 <!-- Zheng Li -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="100">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Zheng Li">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Zheng Li</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1354,9 +1339,6 @@
                 
                 <!-- Aziz Yuldashev -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="300">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Aziz Yuldashev">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Aziz Yuldashev</h3>
                         <div class="team-position">Real Estate Salesperson</div>
@@ -1366,81 +1348,10 @@
                 
                 <!-- Saiful Khan -->
                 <div class="team-member" data-aos="fade-up" data-aos-delay="100">
-                    <div class="team-photo">
-                        <img src="/api/placeholder/400/400" alt="Saiful Khan">
-                    </div>
                     <div class="team-info">
                         <h3 class="team-name">Saiful Khan</h3>
                         <div class="team-position">Real Estate Salesperson</div>
                         <p class="team-bio">Saiful focuses on residential properties in Queens and has a talent for matching families with their ideal homes in diverse neighborhoods.</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="team-group-photo" data-aos="zoom-in">
-                <img src="/api/placeholder/1200/600" alt="East Coast Realty Team" style="max-width: 100%; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
-                <p>The East Coast Realty team at our annual retreat, discussing new ways to better serve our clients.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section class="section testimonials-section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">What Our Clients Say</h2>
-                <p class="section-description">Hear from those who've experienced the East Coast Realty difference</p>
-            </div>
-            <div class="testimonials-container">
-                <div class="testimonial-slider" data-aos="fade-up">
-                    <div class="testimonial-track" id="testimonialTrack">
-                        <div class="testimonial-slide">
-                            <div class="testimonial-content">
-                                <p class="testimonial-text">Working with Zarina and her team at East Coast Realty was a game-changer for our home search. They took the time to understand exactly what we were looking for and showed us properties that perfectly matched our needs. Their knowledge of Queens neighborhoods helped us find the perfect location, and their negotiation skills saved us thousands on our purchase.</p>
-                                <div class="testimonial-author">
-                                    <div class="author-image">
-                                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sarah Martinez">
-                                    </div>
-                                    <div class="author-info">
-                                        <h3>Sarah Martinez</h3>
-                                        <p>First-time Homebuyer</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-slide">
-                            <div class="testimonial-content">
-                                <p class="testimonial-text">As an investor managing multiple properties, I needed a real estate partner I could trust. East Coast Realty has exceeded my expectations in every way. Their market analysis is spot-on, helping me identify undervalued properties with great potential. Their property management services are equally impressive - responsive, thorough, and always professional.</p>
-                                <div class="testimonial-author">
-                                    <div class="author-image">
-                                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Robert Kim">
-                                    </div>
-                                    <div class="author-info">
-                                        <h3>Robert Kim</h3>
-                                        <p>Property Investor</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-slide">
-                            <div class="testimonial-content">
-                                <p class="testimonial-text">Selling our family home of 30 years was emotionally challenging, but Zarina and her team handled everything with such care and professionalism. They guided us through preparing the house for sale, priced it perfectly, and created beautiful marketing materials. The result? Multiple offers within the first week and a sale price that exceeded our expectations!</p>
-                                <div class="testimonial-author">
-                                    <div class="author-image">
-                                        <img src="https://randomuser.me/api/portraits/women/42.jpg" alt="Patricia Johnson">
-                                    </div>
-                                    <div class="author-info">
-                                        <h3>Patricia Johnson</h3>
-                                        <p>Home Seller</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-nav">
-                        <div class="testimonial-dot active" data-index="0"></div>
-                        <div class="testimonial-dot" data-index="1"></div>
-                        <div class="testimonial-dot" data-index="2"></div>
                     </div>
                 </div>
             </div>
