@@ -1,0 +1,5 @@
+# East Coast Realty by Zarina: https://www.eastcoastrealtybyzarina.com
+User-agent: *
+Allow: /
+
+Sitemap: https://www.eastcoastrealtybyzarina.com/sitemap.xml
